@@ -1,2 +1,2 @@
 Welcome to the AAA wiki!
-AAAD
+AAAD![](https://github.com/qwaszxasas/AAA/blob/master/fff.png?raw=true)
