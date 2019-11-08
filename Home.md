@@ -5,4 +5,6 @@ Select a node using CTRL + Shift+C<br>
 Replace nodes and basic operations<br>
 ![](https://github.com/qwaszxasas/AAA/blob/master/MyVideo_14.gif?raw=true)<br>
 **3.Multi-node search replacement**<br>
-![](https://github.com/qwaszxasas/AAA/blob/master/MyVideo_15.gif?raw=true)
+![](https://github.com/qwaszxasas/AAA/blob/master/MyVideo_15.gif?raw=true)<br>
+**4.Quick manual replacement**<br>
+![](https://github.com/qwaszxasas/AAA/blob/master/MyVideo_21.gif?raw=true)<br>
