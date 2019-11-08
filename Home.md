@@ -8,3 +8,6 @@ Replace nodes and basic operations<br>
 ![](https://github.com/qwaszxasas/AAA/blob/master/MyVideo_15.gif?raw=true)<br>
 **4.Quick manual replacement**<br>
 ![](https://github.com/qwaszxasas/AAA/blob/master/MyVideo_21.gif?raw=true)<br>
+**4.Set search scope (cross-blueprint search)**<br>
+![](https://github.com/qwaszxasas/AAA/blob/master/MyVideo_25.gif?raw=true)<br>
+
