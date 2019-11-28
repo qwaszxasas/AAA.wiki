@@ -1,4 +1,4 @@
-**1.Open the search interface Search for selected nodes**<br>
+**1.Open the interface**<br>
 Press when a node is selected [CTRL + Shift+D]<br>
 ![](https://github.com/qwaszxasas/AAA/blob/master/MyVideo_27.gif?raw=true)<br>
 **2.Replacement node**<br>
