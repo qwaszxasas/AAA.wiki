@@ -1,9 +1,9 @@
 **1.Open the search interface Search for selected nodes**<br>
-Select a node using CTRL + Shift+C<br>
-![](https://github.com/qwaszxasas/AAA/blob/master/MyVideo_5.gif?raw=true)<br>
+Press when a node is selected [CTRL + Shift+D]<br>
+![](https://github.com/qwaszxasas/AAA/blob/master/MyVideo_27.gif?raw=true)<br>
 **2.Replacement node**<br>
 Replace nodes and basic operations<br>
-![](https://github.com/qwaszxasas/AAA/blob/master/MyVideo_14.gif?raw=true)<br>
+![](https://github.com/qwaszxasas/AAA/blob/master/MyVideo_28.gif?raw=true)<br>
 **3.Multi-node search replacement**<br>
 ![](https://github.com/qwaszxasas/AAA/blob/master/MyVideo_15.gif?raw=true)<br>
 **4.Quick manual replacement**<br>
