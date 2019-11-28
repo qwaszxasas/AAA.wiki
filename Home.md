@@ -1,5 +1,5 @@
 **1.Open the interface**<br>
-Press when a node is selected [CTRL + Shift+D]<br>
+Press when a node is selected Or when any user area is clicked [CTRL + Shift+D]<br>
 ![](https://github.com/qwaszxasas/AAA/blob/master/MyVideo_27.gif?raw=true)<br>
 **2.Replacement node**<br>
 Replace nodes and basic operations<br>
